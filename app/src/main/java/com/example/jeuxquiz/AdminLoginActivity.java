@@ -1,3 +1,4 @@
+//lina lemtaoui
 package com.example.jeuxquiz;
 
 import android.content.Intent;
